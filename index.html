@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Photography Exhibit</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-neutral-950 text-neutral-100 min-h-screen">
+
+    <!-- Header -->
+    <header class="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between px-5 sm:px-8 md:px-10 pt-8 sm:pt-10 pb-5 sm:pb-6 border-b border-neutral-800">
+      <div>
+        <p class="text-xs tracking-widest text-neutral-500 uppercase mb-1">Group Exhibition · 2025</p>
+        <h1 class="text-3xl sm:text-4xl font-thin italic text-white">Luminous Intervals</h1>
+      </div>
+      <p class="text-xs text-neutral-500 tracking-widest sm:text-right">
+        Gallery Noir — Douala<br>
+        Apr 28 – Jun 14
+      </p>
+    </header>
+
+    <!-- Exhibit grid -->
+    <main class="px-5 sm:px-8 md:px-10 py-8 sm:py-12 max-w-screen-xl mx-auto">
+
+      <p class="text-xs tracking-widest uppercase text-neutral-500 mb-6 sm:mb-8">Selected Works</p>
+
+      <!-- .main-container · grid · grid-cols-3 · gap-8 -->
+      <div class="main-container grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-5 sm:gap-6 md:gap-8">
+
+        <!-- Card 1 · .card · rounded-2xl · p-3 -->
+        <article class="card rounded-2xl p-3 bg-neutral-900 group cursor-pointer transition-transform duration-500 hover:-translate-y-2">
+          <div class="overflow-hidden rounded-xl relative">
+            <img
+              src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=85"
+              alt="Mist-covered mountains at golden hour"
+              class="rounded-xl w-full aspect-[4/5] object-cover transition-transform duration-700 group-hover:scale-105"
+            />
+            <span class="absolute top-3 right-3 text-[10px] tracking-widest bg-black/60 text-neutral-300 px-2 py-1 rounded-full backdrop-blur-sm">Ed. 1/5</span>
+          </div>
+          <div class="px-2 pt-4 pb-2 flex flex-col gap-1">
+            <p class="text-[10px] tracking-widest uppercase text-amber-500">Landscape · 2024</p>
+            <h2 class="subheading font-semibold text-xl text-white">The Quiet Giants</h2>
+            <p class="description text-sm text-neutral-400">4 000 m. Dawn. Long exposure.</p>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="card rounded-2xl p-3 bg-neutral-900 group cursor-pointer transition-transform duration-500 hover:-translate-y-2">
+          <div class="overflow-hidden rounded-xl relative">
+            <img
+              src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=800&q=85"
+              alt="City skyline at dusk with glowing lights"
+              class="rounded-xl w-full aspect-[4/5] object-cover transition-transform duration-700 group-hover:scale-105"
+            />
+            <span class="absolute top-3 right-3 text-[10px] tracking-widest bg-black/60 text-neutral-300 px-2 py-1 rounded-full backdrop-blur-sm">Ed. 2/5</span>
+          </div>
+          <div class="px-2 pt-4 pb-2 flex flex-col gap-1">
+            <p class="text-[10px] tracking-widest uppercase text-amber-500">Urban · 2023</p>
+            <h2 class="subheading font-semibold text-xl text-white">One Thousand Rooftops</h2>
+            <p class="description text-sm text-neutral-400">Solitude within density.</p>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="card rounded-2xl p-3 bg-neutral-900 group cursor-pointer transition-transform duration-500 hover:-translate-y-2">
+          <div class="overflow-hidden rounded-xl relative">
+            <img
+              src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=800&q=85"
+              alt="Aerial view of coastal sand and water patterns"
+              class="rounded-xl w-full aspect-[4/5] object-cover transition-transform duration-700 group-hover:scale-105"
+            />
+            <span class="absolute top-3 right-3 text-[10px] tracking-widest bg-black/60 text-neutral-300 px-2 py-1 rounded-full backdrop-blur-sm">Ed. 1/3</span>
+          </div>
+          <div class="px-2 pt-4 pb-2 flex flex-col gap-1">
+            <p class="text-[10px] tracking-widest uppercase text-amber-500">Abstract · 2024</p>
+            <h2 class="subheading font-semibold text-xl text-white">Tide Script</h2>
+            <p class="description text-sm text-neutral-400">Shore patterns from 80 m.</p>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="card rounded-2xl p-3 bg-neutral-900 group cursor-pointer transition-transform duration-500 hover:-translate-y-2">
+          <div class="overflow-hidden rounded-xl relative">
+            <img
+              src="https://images.unsplash.com/photo-1444464666168-49d633b86797?w=800&q=85"
+              alt="Macro shot of an iridescent bird feather"
+              class="rounded-xl w-full aspect-[4/5] object-cover transition-transform duration-700 group-hover:scale-105"
+            />
+            <span class="absolute top-3 right-3 text-[10px] tracking-widest bg-black/60 text-neutral-300 px-2 py-1 rounded-full backdrop-blur-sm">Ed. 3/5</span>
+          </div>
+          <div class="px-2 pt-4 pb-2 flex flex-col gap-1">
+            <p class="text-[10px] tracking-widest uppercase text-amber-500">Macro · 2023</p>
+            <h2 class="subheading font-semibold text-xl text-white">Barbule III</h2>
+            <p class="description text-sm text-neutral-400">Feather at 10× magnification.</p>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="card rounded-2xl p-3 bg-neutral-900 group cursor-pointer transition-transform duration-500 hover:-translate-y-2">
+          <div class="overflow-hidden rounded-xl relative">
+            <img
+              src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=800&q=85"
+              alt="Geometric shadows on sun-bleached concrete"
+              class="rounded-xl w-full aspect-[4/5] object-cover transition-transform duration-700 group-hover:scale-105"
+            />
+            <span class="absolute top-3 right-3 text-[10px] tracking-widest bg-black/60 text-neutral-300 px-2 py-1 rounded-full backdrop-blur-sm">Ed. 1/5</span>
+          </div>
+          <div class="px-2 pt-4 pb-2 flex flex-col gap-1">
+            <p class="text-[10px] tracking-widest uppercase text-amber-500">Architecture · 2024</p>
+            <h2 class="subheading font-semibold text-xl text-white">Shadow Meridian</h2>
+            <p class="description text-sm text-neutral-400">Time made visible through geometry.</p>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article class="card rounded-2xl p-3 bg-neutral-900 group cursor-pointer transition-transform duration-500 hover:-translate-y-2">
+          <div class="overflow-hidden rounded-xl relative">
+            <img
+              src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=800&q=85"
+              alt="Child running through ocean water at sunset"
+              class="rounded-xl w-full aspect-[4/5] object-cover transition-transform duration-700 group-hover:scale-105"
+            />
+            <span class="absolute top-3 right-3 text-[10px] tracking-widest bg-black/60 text-neutral-300 px-2 py-1 rounded-full backdrop-blur-sm">Ed. 2/3</span>
+          </div>
+          <div class="px-2 pt-4 pb-2 flex flex-col gap-1">
+            <p class="text-[10px] tracking-widest uppercase text-amber-500">Portraiture · 2022</p>
+            <h2 class="subheading font-semibold text-xl text-white">Barefoot Fugue</h2>
+            <p class="description text-sm text-neutral-400">Retreating tide. Pure motion.</p>
+          </div>
+        </article>
+
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-neutral-800 px-5 sm:px-8 md:px-10 py-6 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between text-[10px] tracking-widest text-neutral-600 uppercase">
+      <span>© 2025 Luminous Intervals</span>
+      <span>gallery@lumintervals.com</span>
+    </footer>
+
+  </body>
+</html>
